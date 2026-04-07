@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WP Studio IA | Sites Profissionais para Pequenos Negócios</title>
+<meta name="description" content="Site profissional com domínio próprio em até 72h. Para petshops, salões, dentistas, autônomos e qualquer negócio que quer ser levado a sério.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --roxo: #7c3aed;
+    --roxo-light: #a855f7;
+    --azul: #38bdf8;
+    --escuro: #0a0a14;
+    --escuro2: #10101e;
+    --card-bg: #f7f7fb;
+    --borda: #e5e5f0;
+    --texto: #1a1a2e;
+    --texto-muted: #6b6b8a;
+    --verde-zap: #25d366;
+    --branco: #ffffff;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: #fff;
+    color: var(--texto);
+    line-height: 1.65;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Syne', sans-serif;
+  }
+
+  /* ───────── HERO ───────── */
+  .hero {
+    background: var(--escuro);
+    position: relative;
+    overflow: hidden;
+    padding: 70px 20px 80px;
+    text-align: center;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -120px; left: 50%;
+    transform: translateX(-50%);
+    width: 700px; height: 500px;
+    background: radial-gradient(ellipse at center, rgba(124,58,237,0.35) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero-logo {
+    width: 90px;
+    margin-bottom: 24px;
+    position: relative;
+  }
+
+  .hero-tag {
+    display: inline-block;
+    border: 1px solid rgba(168,85,247,0.4);
+    color: var(--roxo-light);
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 5px 16px;
+    border-radius: 20px;
+    margin-bottom: 24px;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .hero h1 {
+    font-size: clamp(1.8rem, 5vw, 3rem);
+    font-weight: 800;
+    color: #fff;
+    line-height: 1.15;
+    max-width: 680px;
+    margin: 0 auto 20px;
+  }
+
+  .hero h1 span {
+    background: linear-gradient(90deg, var(--roxo-light), var(--azul));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .hero-sub {
+    color: #94a3b8;
+    font-size: 1.05rem;
+    max-width: 520px;
+    margin: 0 auto 36px;
+    font-weight: 300;
+  }
+
+  .btn-zap-hero {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--verde-zap);
+    color: #fff;
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    padding: 16px 36px;
+    border-radius: 50px;
+    text-decoration: none;
+    letter-spacing: 0.02em;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 0 30px rgba(37,211,102,0.3);
+  }
+
+  .btn-zap-hero:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 40px rgba(37,211,102,0.45);
+  }
+
+  .btn-zap-hero svg { width: 20px; height: 20px; fill: #fff; }
+
+  .hero-prova {
+    margin-top: 28px;
+    color: #64748b;
+    font-size: 13px;
+    letter-spacing: 0.04em;
+  }
+
+  /* ───────── FAIXA TRUST ───────── */
+  .trust-bar {
+    background: var(--escuro2);
+    border-top: 1px solid rgba(255,255,255,0.05);
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    padding: 14px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 28px;
+  }
+
+  .trust-bar span {
+    color: #94a3b8;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+  }
+
+  .trust-bar span b { color: var(--azul); font-weight: 500; }
+
+  .trust-dot {
+    width: 6px; height: 6px;
+    background: var(--roxo-light);
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  /* ───────── SEÇÕES GERAIS ───────── */
+  .section {
+    padding: 72px 20px;
+    max-width: 960px;
+    margin: 0 auto;
+  }
+
+  .section-tag {
+    display: inline-block;
+    background: rgba(124,58,237,0.08);
+    color: var(--roxo);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 5px 14px;
+    border-radius: 20px;
+    margin-bottom: 14px;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .section-title {
+    font-size: clamp(1.4rem, 3.5vw, 2rem);
+    font-weight: 700;
+    color: var(--texto);
+    margin-bottom: 10px;
+    line-height: 1.25;
+  }
+
+  .section-sub {
+    color: var(--texto-muted);
+    font-size: 1rem;
+    margin-bottom: 44px;
+    max-width: 560px;
+  }
+
+  /* ───────── DOR ───────── */
+  .dor-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+  }
+
+  .dor-card {
+    background: var(--card-bg);
+    border: 1px solid var(--borda);
+    border-radius: 14px;
+    padding: 20px;
+  }
+
+  .dor-card .dor-icon {
+    width: 36px; height: 36px;
+    background: rgba(124,58,237,0.1);
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 12px;
+  }
+
+  .dor-card .dor-icon svg {
+    width: 18px; height: 18px;
+    stroke: var(--roxo);
+    fill: none;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .dor-card p {
+    font-size: 0.9rem;
+    color: var(--texto-muted);
+    line-height: 1.55;
+  }
+
+  .dor-card strong {
+    display: block;
+    color: var(--texto);
+    font-weight: 500;
+    margin-bottom: 4px;
+    font-size: 0.95rem;
+  }
+
+  /* ───────── PRÉ-VENDA / IMAGEM ───────── */
+  .prevenda {
+    background: var(--escuro);
+    padding: 72px 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .prevenda::before {
+    content: '';
+    position: absolute;
+    bottom: -100px; left: 50%;
+    transform: translateX(-50%);
+    width: 500px; height: 300px;
+    background: radial-gradient(ellipse, rgba(56,189,248,0.15) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .prevenda-inner {
+    max-width: 720px;
+    margin: 0 auto;
+    position: relative;
+  }
+
+  .prevenda h2 {
+    font-size: clamp(1.5rem, 4vw, 2.2rem);
+    color: #fff;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 16px;
+  }
+
+  .prevenda h2 span {
+    color: var(--azul);
+  }
+
+  .prevenda p {
+    color: #94a3b8;
+    font-size: 1rem;
+    margin-bottom: 36px;
+    font-weight: 300;
+  }
+
+  /* ───────── PLACEHOLDER DE IMAGEM ───────── */
+  .img-placeholder {
+    background: rgba(255,255,255,0.04);
+    border: 1px dashed rgba(255,255,255,0.15);
+    border-radius: 16px;
+    padding: 48px 24px;
+    text-align: center;
+    color: #475569;
+    font-size: 13px;
+    line-height: 2;
+    margin-bottom: 36px;
+  }
+
+  .img-placeholder strong {
+    display: block;
+    color: #94a3b8;
+    font-size: 14px;
+    margin-bottom: 6px;
+    font-family: 'Syne', sans-serif;
+  }
+
+  /* ───────── PARA QUEM É ───────── */
+  .publico-section {
+    background: #fafafa;
+    border-top: 1px solid var(--borda);
+    border-bottom: 1px solid var(--borda);
+    padding: 72px 20px;
+  }
+
+  .publico-inner {
+    max-width: 960px;
+    margin: 0 auto;
+  }
+
+  .publico-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 20px;
+    margin-top: 40px;
+  }
+
+  .publico-cat {
+    background: #fff;
+    border: 1px solid var(--borda);
+    border-radius: 14px;
+    padding: 20px;
+  }
+
+  .publico-cat h4 {
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--roxo);
+    margin-bottom: 14px;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+
+  .badge {
+    background: var(--card-bg);
+    border: 1px solid var(--borda);
+    border-radius: 20px;
+    padding: 4px 12px;
+    font-size: 12px;
+    color: var(--texto-muted);
+  }
+
+  /* ───────── PLANOS ───────── */
+  .plans-section {
+    padding: 72px 20px;
+    max-width: 960px;
+    margin: 0 auto;
+  }
+
+  .plans-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 44px;
+  }
+
+  .plan-card {
+    border: 1px solid var(--borda);
+    border-radius: 18px;
+    padding: 28px;
+    background: #fff;
+    position: relative;
+    transition: box-shadow 0.2s;
+  }
+
+  .plan-card:hover {
+    box-shadow: 0 8px 32px rgba(0,0,0,0.07);
+  }
+
+  .plan-card.destaque {
+    border: 2px solid var(--roxo);
+    background: #fff;
+  }
+
+  .plan-popular {
+    position: absolute;
+    top: -13px; left: 50%;
+    transform: translateX(-50%);
+    background: var(--roxo);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 4px 16px;
+    border-radius: 20px;
+    white-space: nowrap;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .plan-nome {
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--texto-muted);
+    margin-bottom: 6px;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .plan-price {
+    font-family: 'Syne', sans-serif;
+    font-size: 2.4rem;
+    font-weight: 800;
+    color: var(--texto);
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+
+  .plan-price sub {
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: var(--texto-muted);
+  }
+
+  .plan-desc {
+    font-size: 0.85rem;
+    color: var(--texto-muted);
+    margin-bottom: 20px;
+    margin-top: 6px;
+  }
+
+  .plan-features {
+    list-style: none;
+    margin-bottom: 24px;
+  }
+
+  .plan-features li {
+    font-size: 0.88rem;
+    color: var(--texto);
+    padding: 7px 0;
+    border-bottom: 1px solid var(--borda);
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    line-height: 1.4;
+  }
+
+  .plan-features li:last-child { border-bottom: none; }
+
+  .check-icon {
+    width: 16px; height: 16px;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  .check-icon svg {
+    width: 16px; height: 16px;
+    stroke: var(--roxo);
+    fill: none;
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .btn-plan {
+    display: block;
+    text-align: center;
+    padding: 12px;
+    border-radius: 10px;
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 0.92rem;
+    text-decoration: none;
+    transition: opacity 0.2s;
+    cursor: pointer;
+  }
+
+  .btn-plan-outline {
+    border: 1.5px solid var(--roxo);
+    color: var(--roxo);
+    background: transparent;
+  }
+
+  .btn-plan-outline:hover { background: rgba(124,58,237,0.05); }
+
+  .btn-plan-solid {
+    background: var(--roxo);
+    color: #fff;
+    border: none;
+  }
+
+  .btn-plan-solid:hover { opacity: 0.88; }
+
+  /* ───────── O QUE VEM NO SITE ───────── */
+  .paginas-box {
+    background: var(--card-bg);
+    border: 1px solid var(--borda);
+    border-radius: 16px;
+    padding: 28px;
+    margin-top: 44px;
+  }
+
+  .paginas-title {
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--texto-muted);
+    margin-bottom: 16px;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .paginas-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .chip {
+    background: #fff;
+    border: 1px solid var(--borda);
+    border-radius: 20px;
+    padding: 6px 14px;
+    font-size: 12.5px;
+    color: var(--texto-muted);
+  }
+
+  /* ───────── POR QUE TER SITE ───────── */
+  .porque-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-top: 44px;
+  }
+
+  .porque-card {
+    background: var(--card-bg);
+    border: 1px solid var(--borda);
+    border-radius: 14px;
+    padding: 22px;
+  }
+
+  .porque-num {
+    font-family: 'Syne', sans-serif;
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--roxo);
+    opacity: 0.25;
+    line-height: 1;
+    margin-bottom: 10px;
+  }
+
+  .porque-card strong {
+    display: block;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--texto);
+    margin-bottom: 6px;
+  }
+
+  .porque-card p {
+    font-size: 0.85rem;
+    color: var(--texto-muted);
+    line-height: 1.6;
+  }
+
+  /* ───────── NÃO É PRA VOCÊ ───────── */
+  .filtro-section {
+    background: #fafafa;
+    border-top: 1px solid var(--borda);
+    border-bottom: 1px solid var(--borda);
+    padding: 60px 20px;
+  }
+
+  .filtro-inner {
+    max-width: 640px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .filtro-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 28px;
+    text-align: left;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .filtro-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #fff;
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+    padding: 12px 16px;
+    font-size: 0.9rem;
+    color: var(--texto-muted);
+  }
+
+  .filtro-x {
+    width: 20px; height: 20px; flex-shrink: 0;
+    background: #fee2e2;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+  }
+
+  .filtro-x svg {
+    width: 10px; height: 10px;
+    stroke: #dc2626; fill: none;
+    stroke-width: 2.5; stroke-linecap: round;
+  }
+
+  /* ───────── FAQ ───────── */
+  .faq-list {
+    max-width: 640px;
+    margin: 40px auto 0;
+  }
+
+  .faq-item {
+    border-bottom: 1px solid var(--borda);
+    padding: 20px 0;
+  }
+
+  .faq-q {
+    font-family: 'Syne', sans-serif;
+    font-size: 0.97rem;
+    font-weight: 600;
+    color: var(--texto);
+    margin-bottom: 8px;
+  }
+
+  .faq-a {
+    font-size: 0.88rem;
+    color: var(--texto-muted);
+    line-height: 1.7;
+  }
+
+  /* ───────── FOOTER CTA ───────── */
+  .footer-cta {
+    background: var(--escuro);
+    padding: 80px 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .footer-cta::before {
+    content: '';
+    position: absolute;
+    top: -80px; left: 50%;
+    transform: translateX(-50%);
+    width: 600px; height: 400px;
+    background: radial-gradient(ellipse, rgba(124,58,237,0.25) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .footer-cta h2 {
+    font-size: clamp(1.6rem, 4vw, 2.4rem);
+    color: #fff;
+    font-weight: 800;
+    margin-bottom: 12px;
+    position: relative;
+  }
+
+  .footer-cta p {
+    color: #94a3b8;
+    font-size: 1rem;
+    margin-bottom: 36px;
+    font-weight: 300;
+    position: relative;
+  }
+
+  .footer-copy {
+    margin-top: 48px;
+    color: #334155;
+    font-size: 12px;
+    position: relative;
+  }
+
+  /* ───────── BOTÃO FLUTUANTE ───────── */
+  .zap-float {
+    position: fixed;
+    bottom: 24px; right: 24px;
+    background: var(--verde-zap);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 22px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 0.88rem;
+    box-shadow: 0 4px 24px rgba(37,211,102,0.45);
+    z-index: 999;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .zap-float:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 30px rgba(37,211,102,0.55);
+  }
+
+  .zap-float svg { width: 20px; height: 20px; fill: #fff; flex-shrink: 0; }
+
+  .zap-pulse {
+    width: 8px; height: 8px;
+    background: #fff;
+    border-radius: 50%;
+    animation: pulse 1.8s infinite;
+    flex-shrink: 0;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(0.7); }
+  }
+
+  /* ───────── DIVISOR ───────── */
+  .divider {
+    height: 1px;
+    background: var(--borda);
+    max-width: 960px;
+    margin: 0 auto;
+  }
+
+  /* ───────── RESPONSIVO ───────── */
+  @media (max-width: 600px) {
+    .zap-float span.label { display: none; }
+    .zap-float { padding: 14px; border-radius: 50%; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <img src="logo-wp.png" alt="WP Studio IA" class="hero-logo">
+  <div class="hero-tag">WP Studio IA — Criação de Sites</div>
+  <h1>Seu cliente pesquisou o seu serviço no Google.<br><span>Mas achou foi seu concorrente.</span></h1>
+  <p class="hero-sub">Enquanto você manda foto por foto no WhatsApp, quem tem site vende mais rápido e passa muito mais profissionalismo. Mude isso em 72 horas.</p>
+  <a class="btn-zap-hero" href="https://wa.me/5586988570869?text=Ol%C3%A1%2C%20eu%20quero%20um%20site%21">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.558 4.12 1.529 5.847L.057 23.49a.75.75 0 0 0 .98.904l5.878-1.904A11.954 11.954 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.907 0-3.686-.528-5.207-1.444l-.373-.222-3.863 1.25 1.334-3.742-.243-.387A9.956 9.956 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+    Quero meu site agora
+  </a>
+  <p class="hero-prova">Domínio próprio incluso &nbsp;·&nbsp; Pronto em 72h &nbsp;·&nbsp; Renovação anual</p>
+</header>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <span><span class="trust-dot"></span> Domínio <b>www.seunome.site</b> incluso</span>
+  <span><span class="trust-dot"></span> Pronto em <b>até 72h</b></span>
+  <span><span class="trust-dot"></span> <b>Renovação anual</b> simples e rápida</span>
+  <span><span class="trust-dot"></span> Suporte direto <b>no WhatsApp</b></span>
+</div>
+
+<!-- DOR -->
+<section>
+  <div class="section">
+    <span class="section-tag">O problema</span>
+    <h2 class="section-title">Sem site, você trabalha mais<br>e ainda assim perde cliente</h2>
+    <p class="section-sub">Reconhece alguma dessas situações?</p>
+
+    <div class="dor-grid">
+      <div class="dor-card">
+        <div class="dor-icon">
+          <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <strong>Explica tudo no WhatsApp</strong>
+        <p>Manda foto, áudio, lista de preços… e o cliente some. Você perdeu tempo e o cliente.</p>
+      </div>
+      <div class="dor-card">
+        <div class="dor-icon">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </div>
+        <strong>Seus serviços não estão organizados</strong>
+        <p>O cliente não sabe o que você faz, quanto cobra ou como te encontrar. Você perde venda por falta de informação.</p>
+      </div>
+      <div class="dor-card">
+        <div class="dor-icon">
+          <svg viewBox="0 0 24 24"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+        </div>
+        <strong>Não passa profissionalismo</strong>
+        <p>Só Instagram não convence. O cliente compara você com quem tem site e parece mais estruturado.</p>
+      </div>
+      <div class="dor-card">
+        <div class="dor-icon">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <strong>Vende só quando está online</strong>
+        <p>Se você não responde na hora, o cliente vai pro próximo. Site trabalha por você 24h.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- IMAGEM 1 — placeholder para gerar com IA -->
+<section class="prevenda">
+  <div class="prevenda-inner">
+    <h2>Um site muda como<br><span>as pessoas te enxergam</span></h2>
+    <p>Do "mandei tudo no WhatsApp e nunca mais soube" para "entrei no site, já vi o que precisava e quero fechar".</p>
+
+    <div style="margin-bottom: 36px; border-radius: 16px; overflow: hidden;">
+      <img src="antes-depois.png" alt="Antes e depois de ter um site profissional" style="width: 100%; display: block; border-radius: 16px;">
+    </div>
+
+    <a class="btn-zap-hero" href="https://wa.me/5586988570869?text=Ol%C3%A1%2C%20eu%20quero%20um%20site%21">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.558 4.12 1.529 5.847L.057 23.49a.75.75 0 0 0 .98.904l5.878-1.904A11.954 11.954 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.907 0-3.686-.528-5.207-1.444l-.373-.222-3.863 1.25 1.334-3.742-.243-.387A9.956 9.956 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+      Quero fechar agora
+    </a>
+  </div>
+</section>
+
+<!-- PARA QUEM É -->
+<section class="publico-section">
+  <div class="publico-inner">
+    <span class="section-tag">Para quem é</span>
+    <h2 class="section-title">Se você vive de cliente,<br>esse site é pra você</h2>
+    <p class="section-sub" style="margin-bottom:0;">Não importa o segmento — se você depende de cliente pra chamar, pra aparecer, pra confiar em você:</p>
+
+    <div class="publico-grid">
+      <div class="publico-cat">
+        <h4><svg viewBox="0 0 24 24" style="width:14px;height:14px;stroke:var(--roxo);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-right:5px;vertical-align:middle"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>Negócio físico</h4>
+        <div class="badges">
+          <span class="badge">Petshop</span>
+          <span class="badge">Padaria</span>
+          <span class="badge">Salão</span>
+          <span class="badge">Barbearia</span>
+          <span class="badge">Restaurante</span>
+          <span class="badge">Loja de roupas</span>
+          <span class="badge">Farmácia</span>
+          <span class="badge">Mercadinho</span>
+        </div>
+      </div>
+      <div class="publico-cat">
+        <h4><svg viewBox="0 0 24 24" style="width:14px;height:14px;stroke:var(--roxo);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-right:5px;vertical-align:middle"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>Prestador de serviço</h4>
+        <div class="badges">
+          <span class="badge">Eletricista</span>
+          <span class="badge">Encanador</span>
+          <span class="badge">Dedetização</span>
+          <span class="badge">Ar-condicionado</span>
+          <span class="badge">Limpeza</span>
+          <span class="badge">Reforma</span>
+        </div>
+      </div>
+      <div class="publico-cat">
+        <h4><svg viewBox="0 0 24 24" style="width:14px;height:14px;stroke:var(--roxo);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-right:5px;vertical-align:middle"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>Profissional autônomo</h4>
+        <div class="badges">
+          <span class="badge">Dentista</span>
+          <span class="badge">Psicólogo</span>
+          <span class="badge">Advogado</span>
+          <span class="badge">Nutricionista</span>
+          <span class="badge">Personal trainer</span>
+          <span class="badge">Designer</span>
+        </div>
+      </div>
+      <div class="publico-cat">
+        <h4><svg viewBox="0 0 24 24" style="width:14px;height:14px;stroke:var(--roxo);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-right:5px;vertical-align:middle"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>Trabalha por conta própria</h4>
+        <div class="badges">
+          <span class="badge">Manicure</span>
+          <span class="badge">Cabeleireira</span>
+          <span class="badge">Boleira</span>
+          <span class="badge">Maquiadora</span>
+          <span class="badge">Sobrancelha</span>
+          <span class="badge">Doces personalizados</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PLANOS -->
+<section>
+  <div class="plans-section">
+    <span class="section-tag">Planos e preços</span>
+    <h2 class="section-title">Quanto custa ter um site?</h2>
+    <p class="section-sub">Todos os planos incluem domínio próprio <strong>(www.seunome.site)</strong> e hospedagem por 12 meses.</p>
+
+    <div class="plans-grid">
+
+      <div class="plan-card">
+        <div class="plan-nome">Básico</div>
+        <div class="plan-price">R$147 <sub>pagamento único</sub></div>
+        <p class="plan-desc">Para quem quer dar o primeiro passo e marcar presença online.</p>
+        <ul class="plan-features">
+          <li><span class="check-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span> 1 página completa</li>
+          <li><span class="check-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span> Até 8 imagens</li>
+          <li><span class="check-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span> Domínio .site incluso</li>
+          <li><span class="check-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span> Botão WhatsApp</li>
+          <li><span class="check-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span> Entrega em 48h</li>
+        </ul>
+        <a class="btn-plan btn-plan-outline" href="https://wa.me/5586988570869?text=Ol%C3%A1%2C%20eu%20quero%20um%20site%21%20Tenho%20interesse%20no%20plano%20B%C3%A1sico.">Quero o Básico</a>
+      </div>
+
+      <div class="plan-card destaque">
+        <div class="plan-popular">Mais escolhido</div>
+        <div class="plan-nome">Profissional</div>
+        <div class="plan-price">R$297 <sub>pagamento único</sub></div>
+        <p class="plan-desc">Para negócios que querem impressionar desde o primeiro clique.</p>
+        <ul class="plan-features">
+          <li><span class="check-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span> 3 páginas</li>
+          <li><span class="check-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span> Até 20 imagens</li>
+          <li><span class="check-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span> Domínio .site incluso</li>
+          <li><span class="check-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span> Galeria de fotos</li>
+          <li><span class="check-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span> Google Maps</li>
+          <li><span class="check-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span> Botão WhatsApp</li>
+          <li><span class="check-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span> Entrega em 72h</li>
+        </ul>
+        <a class="btn-plan btn-plan-solid" href="https://wa.me/5586988570869?text=Ol%C3%A1%2C%20eu%20quero%20um%20site%21%20Tenho%20interesse%20no%20plano%20Profissional.">Quero o Profissional</a>
+      </div>
+
+      <div class="plan-card">
+        <div class="plan-nome">Premium</div>
+        <div class="plan-price">R$497 <sub>pagamento único</sub></div>
+        <p class="plan-desc">Para quem quer uma presença digital completa e bem estruturada.</p>
+        <ul class="plan-features">
+          <li><span class="check-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span> Até 7 páginas</li>
+          <li><span class="check-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span> Até 40 imagens</li>
+          <li><span class="check-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span> Domínio .site incluso</li>
+          <li><span class="check-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span> SEO otimizado</li>
+          <li><span class="check-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span> Google Maps + formulário</li>
+          <li><span class="check-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span> Botão WhatsApp</li>
+          <li><span class="check-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span> Entrega em 72h</li>
+        </ul>
+        <a class="btn-plan btn-plan-outline" href="https://wa.me/5586988570869?text=Ol%C3%A1%2C%20eu%20quero%20um%20site%21%20Tenho%20interesse%20no%20plano%20Premium.">Quero o Premium</a>
+      </div>
+
+    </div>
+
+    <!-- O QUE PODE TER NO SEU SITE -->
+    <div class="paginas-box">
+      <div class="paginas-title">O que seu site pode ter</div>
+      <div class="paginas-chips">
+        <span class="chip">Página inicial</span>
+        <span class="chip">Sobre o negócio</span>
+        <span class="chip">Serviços / produtos</span>
+        <span class="chip">Galeria de fotos</span>
+        <span class="chip">Tabela de preços</span>
+        <span class="chip">Depoimentos</span>
+        <span class="chip">Localização no mapa</span>
+        <span class="chip">Horário de funcionamento</span>
+        <span class="chip">Botão de WhatsApp</span>
+        <span class="chip">Formulário de contato</span>
+        <span class="chip">Redes sociais</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- POR QUE TER UM SITE -->
+<section>
+  <div class="section">
+    <span class="section-tag">Por que vale a pena</span>
+    <h2 class="section-title">O site trabalha por você.<br>Mesmo quando você não está.</h2>
+    <p class="section-sub">Veja o que muda no seu dia a dia com um site profissional.</p>
+
+    <div class="porque-grid">
+      <div class="porque-card">
+        <div class="porque-num">01</div>
+        <strong>Tudo organizado em um lugar</strong>
+        <p>Serviços, preços, fotos, localização e horários. O cliente encontra tudo sem precisar perguntar nada.</p>
+      </div>
+      <div class="porque-card">
+        <div class="porque-num">02</div>
+        <strong>Passa credibilidade</strong>
+        <p>Ter um site com domínio próprio separa negócio sério de quem parece amador. É percepção de valor.</p>
+      </div>
+      <div class="porque-card">
+        <div class="porque-num">03</div>
+        <strong>Cliente chega pronto</strong>
+        <p>Ele já viu seus serviços, seus preços, suas fotos. Chega no WhatsApp pra fechar, não pra perguntar.</p>
+      </div>
+      <div class="porque-card">
+        <div class="porque-num">04</div>
+        <strong>Vende 24h por dia</strong>
+        <p>Seu site não dorme, não está offline, não some do algoritmo. Está lá quando o cliente procurar.</p>
+      </div>
+    </div>
+
+    <div style="margin-top: 36px; border-radius: 16px; overflow: hidden;">
+      <img src="prova.png" alt="Prova social — resultados reais" style="width: 100%; display: block; border-radius: 16px;">
+    </div>
+  </div>
+</section>
+
+<!-- FILTRO — NÃO É PRA VOCÊ -->
+<section class="filtro-section">
+  <div class="filtro-inner">
+    <span class="section-tag">Transparência</span>
+    <h2 class="section-title">Não é pra você se...</h2>
+    <p class="section-sub" style="margin: 8px auto 0; max-width: 460px;">Serviços que não estão inclusos nessa oferta.</p>
+    <div class="filtro-list">
+      <div class="filtro-item">
+        <div class="filtro-x"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></div>
+        Você quer loja virtual com carrinho e pagamento online
+      </div>
+      <div class="filtro-item">
+        <div class="filtro-x"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></div>
+        Você precisa de sistema com login e área de cliente
+      </div>
+      <div class="filtro-item">
+        <div class="filtro-x"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></div>
+        Você quer editar o site sozinho pelo painel
+      </div>
+      <div class="filtro-item">
+        <div class="filtro-x"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></div>
+        Você quer um portal grande e complexo
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="section" style="padding-bottom: 40px;">
+    <span class="section-tag">Dúvidas frequentes</span>
+    <h2 class="section-title">Perguntas que todo mundo faz</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q">O domínio já vem incluso?</div>
+        <div class="faq-a">Sim. O domínio .site ou .online já está incluso nessa oferta pelo prazo de 1 ano. Após esse período, é necessário renovar o serviço. A taxa de R$150 cobre a renovação do domínio mais ajustes no site.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Quanto tempo leva para ficar pronto?</div>
+        <div class="faq-a">Após você me enviar as informações e fotos pelo WhatsApp, entrego em até 72 horas úteis.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Preciso entender de tecnologia?</div>
+        <div class="faq-a">Não. Você me manda o que tem — textos, fotos, informações do negócio — e eu cuido de tudo. Comunicação toda pelo WhatsApp.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Funciona para qualquer tipo de negócio?</div>
+        <div class="faq-a">Para qualquer negócio que queira marcar presença online de forma profissional: petshop, salão, clínica, dentista, boleira, eletricista, advogado — qualquer um.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Posso pedir ajustes depois?</div>
+        <div class="faq-a">Sim. Após a entrega, incluímos uma rodada de ajustes sem custo adicional. Mudanças maiores podem ser orçadas separadamente.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER CTA -->
+<section class="footer-cta">
+  <h2>Pronto para parar de<br>explicar tudo no WhatsApp?</h2>
+  <p>Me chame agora e seu site fica no ar em até 72 horas.</p>
+  <a class="btn-zap-hero" href="https://wa.me/5586988570869?text=Ol%C3%A1%2C%20eu%20quero%20um%20site%21">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.558 4.12 1.529 5.847L.057 23.49a.75.75 0 0 0 .98.904l5.878-1.904A11.954 11.954 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.907 0-3.686-.528-5.207-1.444l-.373-.222-3.863 1.25 1.334-3.742-.243-.387A9.956 9.956 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+    Quero meu site agora
+  </a>
+  <p class="footer-copy">WP Studio IA &nbsp;·&nbsp; Criação de Sites para Pequenos Negócios</p>
+</section>
+
+<!-- BOTÃO FLUTUANTE -->
+<a class="zap-float" href="https://wa.me/5586988570869?text=Ol%C3%A1%2C%20eu%20quero%20um%20site%21">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.558 4.12 1.529 5.847L.057 23.49a.75.75 0 0 0 .98.904l5.878-1.904A11.954 11.954 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.907 0-3.686-.528-5.207-1.444l-.373-.222-3.863 1.25 1.334-3.742-.243-.387A9.956 9.956 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+  <span class="label">Falar no WhatsApp</span>
+  <span class="zap-pulse"></span>
+</a>
+
+</body>
+</html>
